@@ -1,0 +1,22 @@
+{
+  "name": "pillow-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review Pillow code with current APIs \u2014 Image.Resampling enums, mode conversion before save, EXIF orientation handled, no removed constants.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pillow-consistency",
+      "description": "Write and review Pillow code with current APIs \u2014 Image.Resampling enums, mode conversion before save, EXIF orientation handled, no removed constants.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
